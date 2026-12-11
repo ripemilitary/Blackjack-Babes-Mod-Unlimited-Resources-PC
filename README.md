@@ -87,3 +87,4 @@ Community forum: https://ero-games.forumotion.com/f50-blackjack-babes-hack
 ## Keywords
 
 *blackjack babes mod, blackjack babes mod download, blackjack babes unlocked, blackjack babes full version, blackjack babes mod menu, blackjack babes mod pc, blackjack babes mod steam, blackjack babes hack, blackjack babes unlimited gems, blackjack babes all scene, blackjack babes*
+ 
